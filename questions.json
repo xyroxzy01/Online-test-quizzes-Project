@@ -1,0 +1,877 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["Berlin", "Madrid", "Paris", "Rome"],
+    "answer": "Paris"
+  },
+  {
+    "question": "Which language is primarily used for iOS app development?",
+    "options": ["Swift", "Java", "Kotlin", "C#"],
+    "answer": "Swift"
+  },
+  {
+    "question": "Which data structure uses FIFO ordering?",
+    "options": ["Stack", "Queue", "Tree", "Graph"],
+    "answer": "Queue"
+  },
+  {
+    "question": "Which operator is used for exponentiation in Python?",
+    "options": ["^", "**", "%", "//"],
+    "answer": "**"
+  },
+  {
+    "question": "What is the capital of Bihar?",
+    "options": ["Mumbai", "Patna", "Hyderabad", "Chennai"],
+    "answer": "Patna"
+  },
+  {
+    "question": "Who developed the theory of relativity?",
+    "options": ["Isaac Newton", "Albert Einstein", "Niels Bohr", "Galileo Galilei"],
+    "answer": "Albert Einstein"
+  },
+  {
+    "question": "Which gas do plants absorb from the atmosphere for photosynthesis?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+    "answer": "Carbon Dioxide"
+  },
+  {
+    "question": "What is H2O commonly known as?",
+    "options": ["Salt", "Hydrogen Peroxide", "Water", "Oxygen"],
+    "answer": "Water"
+  },
+  {
+    "question": "Which planet is known as the Red Planet?",
+    "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "answer": "Mars"
+  },
+  {
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "options": ["Charles Dickens", "William Shakespeare", "Leo Tolstoy", "Mark Twain"],
+    "answer": "William Shakespeare"
+  },
+  {
+    "question": "Which element has the chemical symbol 'O'?",
+    "options": ["Gold", "Oxygen", "Silver", "Iron"],
+    "answer": "Oxygen"
+  },
+  {
+    "question": "What is the square root of 144?",
+    "options": ["10", "11", "12", "13"],
+    "answer": "12"
+  },
+  {
+    "question": "Which continent is India a part of?",
+    "options": ["Africa", "Asia", "Europe", "Australia"],
+    "answer": "Asia"
+  },
+  {
+    "question": "Which instrument is used to measure temperature?",
+    "options": ["Barometer", "Thermometer", "Hygrometer", "Anemometer"],
+    "answer": "Thermometer"
+  },
+  {
+    "question": "In which year did the first man land on the moon?",
+    "options": ["1965", "1969", "1972", "1959"],
+    "answer": "1969"
+  },
+  {
+    "question": "Which is the largest mammal?",
+    "options": ["Elephant", "Blue Whale", "Giraffe", "Hippopotamus"],
+    "answer": "Blue Whale"
+  },
+  {
+    "question": "What is the chemical formula for table salt?",
+    "options": ["NaCl", "KCl", "H2O", "CO2"],
+    "answer": "NaCl"
+  },
+  {
+    "question": "Which programming language is most associated with data science?",
+    "options": ["C", "Java", "Python", "Assembly"],
+    "answer": "Python"
+  },
+  {
+    "question": "Who painted the Mona Lisa?",
+    "options": ["Pablo Picasso", "Leonardo da Vinci", "Vincent van Gogh", "Michelangelo"],
+    "answer": "Leonardo da Vinci"
+  },
+  {
+    "question": "Which organ pumps blood through the body?",
+    "options": ["Lungs", "Brain", "Heart", "Liver"],
+    "answer": "Heart"
+  },
+  {
+    "question": "Which country is home to the Great Pyramid of Giza?",
+    "options": ["Mexico", "Peru", "Egypt", "India"],
+    "answer": "Egypt"
+  },
+  {
+    "question": "What is 7 x 8?",
+    "options": ["54", "56", "58", "60"],
+    "answer": "56"
+  },
+  {
+    "question": "Which device is used to listen to sound?",
+    "options": ["Microphone", "Speaker", "Earphone", "Antenna"],
+    "answer": "Earphone"
+  },
+  {
+    "question": "Which is the smallest prime number?",
+    "options": ["0", "1", "2", "3"],
+    "answer": "2"
+  },
+  {
+    "question": "What does CPU stand for?",
+    "options": ["Central Process Unit", "Central Processing Unit", "Computer Processing Unit", "Control Processing Unit"],
+    "answer": "Central Processing Unit"
+  },
+  {
+    "question": "Which metal is liquid at room temperature?",
+    "options": ["Iron", "Mercury", "Aluminium", "Copper"],
+    "answer": "Mercury"
+  },
+  {
+    "question": "Which city is the capital of Japan?",
+    "options": ["Beijing", "Seoul", "Tokyo", "Bangkok"],
+    "answer": "Tokyo"
+  },
+  {
+    "question": "What is the freezing point of water in Celsius?",
+    "options": ["0°C", "32°C", "100°C", "-10°C"],
+    "answer": "0°C"
+  },
+  {
+    "question": "Who is known as the 'Father of Computers'?",
+    "options": ["Alan Turing", "Charles Babbage", "Bill Gates", "Steve Jobs"],
+    "answer": "Charles Babbage"
+  },
+  {
+    "question": "What is the largest planet in our solar system?",
+    "options": ["Earth", "Venus", "Jupiter", "Saturn"],
+    "answer": "Jupiter"
+  },
+  {
+    "question": "Which element has atomic number 1?",
+    "options": ["Helium", "Hydrogen", "Oxygen", "Carbon"],
+    "answer": "Hydrogen"
+  },
+  {
+    "question": "Which country invented paper?",
+    "options": ["Egypt", "China", "Greece", "India"],
+    "answer": "China"
+  },
+  {
+    "question": "What is the currency of the United Kingdom?",
+    "options": ["Euro", "Dollar", "Pound Sterling", "Rupee"],
+    "answer": "Pound Sterling"
+  },
+  {
+    "question": "What is the chemical symbol for gold?",
+    "options": ["Au", "Ag", "Gd", "Go"],
+    "answer": "Au"
+  },
+  {
+    "question": "Which animal is known as the 'King of the Jungle'?",
+    "options": ["Tiger", "Lion", "Elephant", "Gorilla"],
+    "answer": "Lion"
+  },
+  {
+    "question": "Which continent has the largest area?",
+    "options": ["Africa", "Asia", "North America", "Europe"],
+    "answer": "Asia"
+  },
+  {
+    "question": "Which is the longest river in the world?",
+    "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+    "answer": "Nile"
+  },
+  {
+    "question": "What is the main gas in Earth's atmosphere?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Argon"],
+    "answer": "Nitrogen"
+  },
+  {
+    "question": "What does HTTP stand for?",
+    "options": ["HyperText Transfer Protocol", "HighText Transfer Protocol", "HyperText Transmission Program", "Hyperlink Transfer Protocol"],
+    "answer": "HyperText Transfer Protocol"
+  },
+  {
+    "question": "Which organ aids digestion by producing bile?",
+    "options": ["Heart", "Liver", "Kidney", "Lungs"],
+    "answer": "Liver"
+  },
+  {
+    "question": "What is 15% of 200?",
+    "options": ["20", "25", "30", "35"],
+    "answer": "30"
+  },
+  {
+    "question": "Who discovered penicillin?",
+    "options": ["Alexander Fleming", "Louis Pasteur", "Marie Curie", "Thomas Edison"],
+    "answer": "Alexander Fleming"
+  },
+  {
+    "question": "Which metal is the best conductor of electricity?",
+    "options": ["Iron", "Copper", "Silver", "Gold"],
+    "answer": "Silver"
+  },
+  {
+    "question": "Which planet has rings around it?",
+    "options": ["Mars", "Venus", "Saturn", "Mercury"],
+    "answer": "Saturn"
+  },
+  {
+    "question": "Which programming language is known for web front-end?",
+    "options": ["Python", "C++", "JavaScript", "Java"],
+    "answer": "JavaScript"
+  },
+  {
+    "question": "Which Indian festival is known as the festival of lights?",
+    "options": ["Holi", "Diwali", "Eid", "Navratri"],
+    "answer": "Diwali"
+  },
+  {
+    "question": "What is the largest ocean on Earth?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+    "answer": "Pacific Ocean"
+  },
+  {
+    "question": "Which device converts chemical energy into electrical energy?",
+    "options": ["Motor", "Battery", "Generator", "Transformer"],
+    "answer": "Battery"
+  },
+  {
+    "question": "What is the term for animals that eat both plants and meat?",
+    "options": ["Herbivores", "Carnivores", "Omnivores", "Insectivores"],
+    "answer": "Omnivores"
+  },
+  {
+    "question": "Who wrote the national anthem of India, 'Jana Gana Mana'?",
+    "options": ["Bankim Chandra Chatterjee", "Rabindranath Tagore", "Subramania Bharati", "Bharatendu Harishchandra"],
+    "answer": "Rabindranath Tagore"
+  },
+  {
+    "question": "Which vitamin is produced when skin is exposed to sunlight?",
+    "options": ["Vitamin A", "Vitamin B12", "Vitamin C", "Vitamin D"],
+    "answer": "Vitamin D"
+  },
+  {
+    "question": "Which is the smallest continent by land area?",
+    "options": ["Europe", "Australia", "Antarctica", "South America"],
+    "answer": "Australia"
+  },
+  {
+    "question": "Who is the author of 'Harry Potter' series?",
+    "options": ["J.R.R. Tolkien", "J.K. Rowling", "C.S. Lewis", "George R.R. Martin"],
+    "answer": "J.K. Rowling"
+  },
+  {
+    "question": "What is the SI unit of force?",
+    "options": ["Newton", "Joule", "Watt", "Pascal"],
+    "answer": "Newton"
+  },
+  {
+    "question": "Which instrument is used to measure atmospheric pressure?",
+    "options": ["Hygrometer", "Barometer", "Thermometer", "Altimeter"],
+    "answer": "Barometer"
+  },
+  {
+    "question": "Which element is needed for combustion?",
+    "options": ["Nitrogen", "Hydrogen", "Oxygen", "Carbon Dioxide"],
+    "answer": "Oxygen"
+  },
+  {
+    "question": "Which country is Paris the capital of?",
+    "options": ["Italy", "Germany", "France", "Belgium"],
+    "answer": "France"
+  },
+  {
+    "question": "Which part of the plant conducts photosynthesis?",
+    "options": ["Root", "Stem", "Leaf", "Flower"],
+    "answer": "Leaf"
+  },
+  {
+    "question": "Which is the fastest land animal?",
+    "options": ["Lion", "Cheetah", "Tiger", "Leopard"],
+    "answer": "Cheetah"
+  },
+  {
+    "question": "Which is the main language spoken in Brazil?",
+    "options": ["Spanish", "Portuguese", "English", "French"],
+    "answer": "Portuguese"
+  },
+  {
+    "question": "Which gas do humans breathe out?",
+    "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Helium"],
+    "answer": "Carbon Dioxide"
+  },
+  {
+    "question": "What does RAM stand for in computers?",
+    "options": ["Readily Accessible Memory", "Random Access Memory", "Remote Access Memory", "Run-time Access Memory"],
+    "answer": "Random Access Memory"
+  },
+  {
+    "question": "What is the boiling point of water at sea level (°C)?",
+    "options": ["90°C", "95°C", "100°C", "105°C"],
+    "answer": "100°C"
+  },
+  {
+    "question": "Which famous scientist formulated the laws of motion?",
+    "options": ["Albert Einstein", "Isaac Newton", "Nikola Tesla", "Galileo Galilei"],
+    "answer": "Isaac Newton"
+  },
+  {
+    "question": "Which city is known as the 'Big Apple'?",
+    "options": ["Los Angeles", "Chicago", "New York City", "San Francisco"],
+    "answer": "New York City"
+  },
+  {
+    "question": "Which is the chemical symbol for iron?",
+    "options": ["Ir", "Fe", "I", "In"],
+    "answer": "Fe"
+  },
+  {
+    "question": "Which organ is primarily responsible for detoxifying the body?",
+    "options": ["Kidney", "Liver", "Lungs", "Heart"],
+    "answer": "Liver"
+  },
+  {
+    "question": "Which year did World War II end?",
+    "options": ["1942", "1945", "1948", "1950"],
+    "answer": "1945"
+  },
+  {
+    "question": "Which vitamin is abundant in citrus fruits?",
+    "options": ["Vitamin A", "Vitamin B", "Vitamin C", "Vitamin D"],
+    "answer": "Vitamin C"
+  },
+  {
+    "question": "Which country is known for the kangaroo and koala?",
+    "options": ["Australia", "India", "Brazil", "South Africa"],
+    "answer": "Australia"
+  },
+  {
+    "question": "What is the chemical symbol for sodium?",
+    "options": ["S", "Sn", "Na", "So"],
+    "answer": "Na"
+  },
+  {
+    "question": "Which instrument is used to view stars and planets?",
+    "options": ["Microscope", "Telescope", "Periscope", "Stethoscope"],
+    "answer": "Telescope"
+  },
+  {
+    "question": "Which prophet wrote the Bhagavad Gita? (choose best match)",
+    "options": ["Vyasa", "Valmiki", "Tulsidas", "Kabir"],
+    "answer": "Vyasa"
+  },
+  {
+    "question": "Which organelles are known as the powerhouse of the cell?",
+    "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi apparatus"],
+    "answer": "Mitochondria"
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "options": ["Sydney", "Melbourne", "Canberra", "Perth"],
+    "answer": "Canberra"
+  },
+  {
+    "question": "Which planet is closest to the Sun?",
+    "options": ["Venus", "Mercury", "Earth", "Mars"],
+    "answer": "Mercury"
+  },
+  {
+    "question": "How many degrees are in a right angle?",
+    "options": ["45", "90", "180", "360"],
+    "answer": "90"
+  },
+  {
+    "question": "Which blood type is known as the universal donor?",
+    "options": ["A", "B", "AB", "O negative"],
+    "answer": "O negative"
+  },
+  {
+    "question": "Which country hosts the city of Istanbul?",
+    "options": ["Greece", "Turkey", "Bulgaria", "Egypt"],
+    "answer": "Turkey"
+  },
+  {
+    "question": "In computing, what does 'URL' stand for?",
+    "options": ["Universal Resource Locator", "Uniform Resource Locator", "Universal Resource Link", "Uniform Resource Link"],
+    "answer": "Uniform Resource Locator"
+  },
+  {
+    "question": "What is the hardest natural substance on Earth?",
+    "options": ["Gold", "Iron", "Diamond", "Graphite"],
+    "answer": "Diamond"
+  },
+  {
+    "question": "What is the value of pi (π) rounded to two decimal places?",
+    "options": ["3.12", "3.14", "3.16", "3.18"],
+    "answer": "3.14"
+  },
+  {
+    "question": "Which sea creature has eight arms?",
+    "options": ["Squid", "Jellyfish", "Octopus", "Starfish"],
+    "answer": "Octopus"
+  },
+  {
+    "question": "Which is the capital of Canada?",
+    "options": ["Toronto", "Vancouver", "Ottawa", "Montreal"],
+    "answer": "Ottawa"
+  },
+  {
+    "question": "Which metal is used to make electrical wires commonly?",
+    "options": ["Aluminium", "Copper", "Lead", "Tin"],
+    "answer": "Copper"
+  },
+  {
+    "question": "Which planet is known for having a Great Red Spot?",
+    "options": ["Saturn", "Jupiter", "Uranus", "Neptune"],
+    "answer": "Jupiter"
+  },
+  {
+    "question": "Which scientist proposed the three laws of motion?",
+    "options": ["Galileo", "Newton", "Einstein", "Kepler"],
+    "answer": "Newton"
+  },
+  {
+    "question": "Which year did India gain independence?",
+    "options": ["1945", "1947", "1950", "1952"],
+    "answer": "1947"
+  },
+  {
+    "question": "Which programming language uses indentation as syntax?",
+    "options": ["C++", "Java", "Python", "Ruby"],
+    "answer": "Python"
+  },
+  {
+    "question": "Which animal is known for its black and white stripes?",
+    "options": ["Tiger", "Lion", "Zebra", "Hyena"],
+    "answer": "Zebra"
+  },
+  {
+    "question": "Which disease is prevented by vaccination using attenuated virus historically?",
+    "options": ["Polio", "Smallpox", "Measles", "Rabies"],
+    "answer": "Smallpox"
+  },
+  {
+    "question": "Which is the longest bone in the human body?",
+    "options": ["Tibia", "Humerus", "Femur", "Fibula"],
+    "answer": "Femur"
+  },
+  {
+    "question": "What is the chemical symbol for potassium?",
+    "options": ["P", "Pt", "K", "Po"],
+    "answer": "K"
+  },
+  {
+    "question": "Which gas is used in balloons to make them float?",
+    "options": ["Oxygen", "Nitrogen", "Helium", "Carbon Dioxide"],
+    "answer": "Helium"
+  },
+  {
+    "question": "Who is known as the father of the Indian Constitution?",
+    "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "B.R. Ambedkar", "Sardar Patel"],
+    "answer": "B.R. Ambedkar"
+  },
+  {
+    "question": "Which is the capital city of Russia?",
+    "options": ["Saint Petersburg", "Moscow", "Kazan", "Sochi"],
+    "answer": "Moscow"
+  },
+  {
+    "question": "Which number is an even prime number?",
+    "options": ["1", "2", "3", "5"],
+    "answer": "2"
+  },
+  {
+    "question": "Which organ filters blood to produce urine?",
+    "options": ["Liver", "Pancreas", "Kidney", "Spleen"],
+    "answer": "Kidney"
+  },
+  {
+    "question": "Which continent is Egypt situated in?",
+    "options": ["Asia", "Africa", "Europe", "South America"],
+    "answer": "Africa"
+  },
+  {
+    "question": "What is the process by which green plants make food?",
+    "options": ["Respiration", "Photosynthesis", "Digestion", "Fermentation"],
+    "answer": "Photosynthesis"
+  },
+  {
+    "question": "Which unit is used to measure electrical current?",
+    "options": ["Volt", "Ohm", "Ampere", "Watt"],
+    "answer": "Ampere"
+  },
+  {
+    "question": "Which is the tallest mountain in the world above sea level?",
+    "options": ["K2", "Kangchenjunga", "Mount Everest", "Lhotse"],
+    "answer": "Mount Everest"
+  },
+  {
+    "question": "Which country is the Taj Mahal located in?",
+    "options": ["Pakistan", "India", "Bangladesh", "Nepal"],
+    "answer": "India"
+  },
+  {
+    "question": "Which food group is the main source of protein?",
+    "options": ["Fruits", "Vegetables", "Dairy & Meat", "Sugars"],
+    "answer": "Dairy & Meat"
+  },
+  {
+    "question": "Which device is used to amplify sound signals?",
+    "options": ["Microphone", "Amplifier", "Speaker", "Transmitter"],
+    "answer": "Amplifier"
+  },
+  {
+    "question": "Which planet is known as the Earth's twin because of similar size?",
+    "options": ["Mars", "Venus", "Mercury", "Neptune"],
+    "answer": "Venus"
+  },
+  {
+    "question": "What is the result of 9 squared (9^2)?",
+    "options": ["18", "81", "27", "72"],
+    "answer": "81"
+  },
+  {
+    "question": "Which organ produces insulin?",
+    "options": ["Liver", "Pancreas", "Stomach", "Intestine"],
+    "answer": "Pancreas"
+  },
+  {
+    "question": "Which is the capital of Germany?",
+    "options": ["Munich", "Hamburg", "Berlin", "Frankfurt"],
+    "answer": "Berlin"
+  },
+  {
+    "question": "Which instrument measures humidity?",
+    "options": ["Barometer", "Hygrometer", "Thermometer", "Anemometer"],
+    "answer": "Hygrometer"
+  },
+  {
+    "question": "What is the chemical formula for carbon dioxide?",
+    "options": ["CO", "CO2", "C2O", "C02"],
+    "answer": "CO2"
+  },
+  {
+    "question": "Which festival uses colors and celebrates spring in India?",
+    "options": ["Diwali", "Holi", "Eid", "Christmas"],
+    "answer": "Holi"
+  },
+  {
+    "question": "Which part of the eye controls the amount of light entering?",
+    "options": ["Retina", "Iris", "Lens", "Cornea"],
+    "answer": "Iris"
+  },
+  {
+    "question": "Which country is known as the Land of the Rising Sun?",
+    "options": ["China", "Japan", "Korea", "Thailand"],
+    "answer": "Japan"
+  },
+  {
+    "question": "Which is the largest organ in the human body?",
+    "options": ["Liver", "Skin", "Heart", "Lungs"],
+    "answer": "Skin"
+  },
+  {
+    "question": "Which is the currency of Japan?",
+    "options": ["Yen", "Dollar", "Won", "Rupee"],
+    "answer": "Yen"
+  },
+  {
+    "question": "Which mathematician is famous for the theorem a^2 + b^2 = c^2?",
+    "options": ["Euclid", "Pythagoras", "Archimedes", "Newton"],
+    "answer": "Pythagoras"
+  },
+  {
+    "question": "Which bone protects the brain?",
+    "options": ["Rib", "Skull", "Femur", "Pelvis"],
+    "answer": "Skull"
+  },
+  {
+    "question": "Which is the smallest planet in our solar system (by current definition)?",
+    "options": ["Mercury", "Pluto", "Mars", "Venus"],
+    "answer": "Mercury"
+  },
+  {
+    "question": "Which language is used to create Android apps primarily?",
+    "options": ["Swift", "Kotlin/Java", "C#", "PHP"],
+    "answer": "Kotlin/Java"
+  },
+  {
+    "question": "Which city is the capital of Italy?",
+    "options": ["Rome", "Milan", "Naples", "Florence"],
+    "answer": "Rome"
+  },
+  {
+    "question": "Which gas is essential for respiration?",
+    "options": ["Nitrogen", "Carbon Dioxide", "Oxygen", "Hydrogen"],
+    "answer": "Oxygen"
+  },
+  {
+    "question": "Which chemical is used to sterilize swimming pools commonly?",
+    "options": ["Chlorine", "Ozone", "Iodine", "Fluoride"],
+    "answer": "Chlorine"
+  },
+  {
+    "question": "Which mathematical operation is inverse of multiplication?",
+    "options": ["Addition", "Subtraction", "Division", "Exponentiation"],
+    "answer": "Division"
+  },
+  {
+    "question": "Which is the nearest star to Earth?",
+    "options": ["Sirius", "Proxima Centauri", "Alpha Centauri A", "The Sun"],
+    "answer": "The Sun"
+  },
+  {
+    "question": "Which famous scientist is associated with the equation E = mc^2?",
+    "options": ["Isaac Newton", "Albert Einstein", "Niels Bohr", "James Clerk Maxwell"],
+    "answer": "Albert Einstein"
+  },
+  {
+    "question": "Which country has the largest population in the world (approx.)?",
+    "options": ["India", "United States", "China", "Russia"],
+    "answer": "China"
+  },
+  {
+    "question": "Which device is used to measure electric resistance?",
+    "options": ["Voltmeter", "Ammeter", "Ohmmeter", "Wattmeter"],
+    "answer": "Ohmmeter"
+  },
+  {
+    "question": "Which animal is known for building dams?",
+    "options": ["Beaver", "Otter", "Beetle", "Hedgehog"],
+    "answer": "Beaver"
+  },
+  {
+    "question": "What is the capital of South Africa (one of the capitals)?",
+    "options": ["Cape Town", "Johannesburg", "Pretoria", "Durban"],
+    "answer": "Pretoria"
+  },
+  {
+    "question": "Which organ in humans stores bile?",
+    "options": ["Stomach", "Gallbladder", "Pancreas", "Liver"],
+    "answer": "Gallbladder"
+  },
+  {
+    "question": "Which is the biggest desert on Earth?",
+    "options": ["Sahara", "Gobi", "Kalahari", "Antarctic Desert"],
+    "answer": "Antarctic Desert"
+  },
+  {
+    "question": "Which country is famous for tulips and windmills?",
+    "options": ["Belgium", "Netherlands", "Denmark", "Switzerland"],
+    "answer": "Netherlands"
+  },
+  {
+    "question": "Which famous ancient wonder was located in Babylon?",
+    "options": ["Pyramids", "Hanging Gardens", "Colossus", "Lighthouse of Alexandria"],
+    "answer": "Hanging Gardens"
+  },
+  {
+    "question": "Which part of the cell contains genetic material?",
+    "options": ["Mitochondria", "Ribosome", "Nucleus", "Cytoplasm"],
+    "answer": "Nucleus"
+  },
+  {
+    "question": "Which is the chemical symbol for silver?",
+    "options": ["Si", "Sg", "Ag", "Al"],
+    "answer": "Ag"
+  },
+  {
+    "question": "What is the most abundant element in the Earth's crust?",
+    "options": ["Oxygen", "Silicon", "Aluminium", "Iron"],
+    "answer": "Oxygen"
+  },
+  {
+    "question": "Which online encyclopedia is crowd-sourced and widely used?",
+    "options": ["Encyclopedia Britannica", "Wikipedia", "Britannica Online", "World Book"],
+    "answer": "Wikipedia"
+  },
+  {
+    "question": "Which country is the origin of the Olympic Games?",
+    "options": ["Italy", "Egypt", "Greece", "China"],
+    "answer": "Greece"
+  },
+  {
+    "question": "Which is the largest gland in the human body?",
+    "options": ["Kidney", "Liver", "Thyroid", "Adrenal"],
+    "answer": "Liver"
+  },
+  {
+    "question": "Which is the capital of Spain?",
+    "options": ["Barcelona", "Seville", "Madrid", "Valencia"],
+    "answer": "Madrid"
+  },
+  {
+    "question": "Which element helps make bones and teeth strong?",
+    "options": ["Iron", "Calcium", "Potassium", "Sodium"],
+    "answer": "Calcium"
+  },
+  {
+    "question": "Which mountain range separates Europe and Asia?",
+    "options": ["Andes", "Urals", "Himalayas", "Alps"],
+    "answer": "Urals"
+  },
+  {
+    "question": "Which is the chemical formula for methane?",
+    "options": ["CH4", "CO2", "C2H6", "C3H8"],
+    "answer": "CH4"
+  },
+  {
+    "question": "Which city hosted the 2012 Summer Olympics?",
+    "options": ["Beijing", "London", "Rio de Janeiro", "Tokyo"],
+    "answer": "London"
+  },
+  {
+    "question": "Which is the largest internal organ of the human body?",
+    "options": ["Lungs", "Heart", "Liver", "Kidneys"],
+    "answer": "Liver"
+  },
+  {
+    "question": "Which country is famous for the Eiffel Tower?",
+    "options": ["Germany", "France", "Italy", "Spain"],
+    "answer": "France"
+  },
+  {
+    "question": "Which mathematical symbol denotes square root?",
+    "options": ["^", "√", "∑", "π"],
+    "answer": "√"
+  },
+  {
+    "question": "Which is the smallest ocean by area?",
+    "options": ["Arctic Ocean", "Atlantic Ocean", "Indian Ocean", "Southern Ocean"],
+    "answer": "Arctic Ocean"
+  },
+  {
+    "question": "Which is the largest city in India by population (approx.)?",
+    "options": ["Delhi", "Mumbai", "Bangalore", "Chennai"],
+    "answer": "Mumbai"
+  },
+  {
+    "question": "What is the primary language of Egypt?",
+    "options": ["Arabic", "English", "French", "Hebrew"],
+    "answer": "Arabic"
+  },
+  {
+    "question": "Which is the fastest marine animal?",
+    "options": ["Sailfish", "Dolphin", "Shark", "Tuna"],
+    "answer": "Sailfish"
+  },
+  {
+    "question": "Which instrument is used to measure earthquakes?",
+    "options": ["Seismograph", "Thermometer", "Barometer", "Accelerometer"],
+    "answer": "Seismograph"
+  },
+  {
+    "question": "Which organ produces digestive enzymes and insulin?",
+    "options": ["Liver", "Pancreas", "Gallbladder", "Kidney"],
+    "answer": "Pancreas"
+  },
+  {
+    "question": "Which Italian city is famous for canals and gondolas?",
+    "options": ["Venice", "Rome", "Naples", "Milan"],
+    "answer": "Venice"
+  },
+  {
+    "question": "Which is the boiling point of water in Fahrenheit?",
+    "options": ["100°F", "180°F", "212°F", "300°F"],
+    "answer": "212°F"
+  },
+  {
+    "question": "Which vitamin is important for blood clotting?",
+    "options": ["Vitamin A", "Vitamin C", "Vitamin K", "Vitamin D"],
+    "answer": "Vitamin K"
+  },
+  {
+    "question": "Which is the study of weather and atmosphere?",
+    "options": ["Geology", "Meteorology", "Astronomy", "Biology"],
+    "answer": "Meteorology"
+  },
+  {
+    "question": "Which continent is Argentina located on?",
+    "options": ["North America", "South America", "Europe", "Africa"],
+    "answer": "South America"
+  },
+  {
+    "question": "Which blood cells help fight infections?",
+    "options": ["Red blood cells", "White blood cells", "Platelets", "Plasma"],
+    "answer": "White blood cells"
+  },
+  {
+    "question": "Which is the largest island in the world?",
+    "options": ["Borneo", "Madagascar", "Greenland", "New Guinea"],
+    "answer": "Greenland"
+  },
+  {
+    "question": "Which programming language is primarily used for iOS apps (older language)?",
+    "options": ["Java", "Objective-C", "C#", "PHP"],
+    "answer": "Objective-C"
+  },
+  {
+    "question": "What is the chemical symbol for lead?",
+    "options": ["Pb", "Ld", "Le", "Pd"],
+    "answer": "Pb"
+  },
+  {
+    "question": "Which ocean lies to the east of Africa?",
+    "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+    "answer": "Indian Ocean"
+  },
+  {
+    "question": "Which instrument measures wind speed?",
+    "options": ["Anemometer", "Barometer", "Hygrometer", "Thermometer"],
+    "answer": "Anemometer"
+  },
+  {
+    "question": "Which is the largest planet by mass?",
+    "options": ["Earth", "Jupiter", "Saturn", "Neptune"],
+    "answer": "Jupiter"
+  },
+  {
+    "question": "Which is the study of living organisms?",
+    "options": ["Chemistry", "Physics", "Biology", "Geology"],
+    "answer": "Biology"
+  },
+  {
+    "question": "Which gas is most responsible for the greenhouse effect?",
+    "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "answer": "Carbon Dioxide"
+  },
+  {
+    "question": "Which is the capital of Turkey?",
+    "options": ["Istanbul", "Ankara", "Izmir", "Bursa"],
+    "answer": "Ankara"
+  },
+  {
+    "question": "Which number is a multiple of 3?",
+    "options": ["10", "14", "21", "25"],
+    "answer": "21"
+  },
+  {
+    "question": "Which plant part absorbs water and nutrients?",
+    "options": ["Leaves", "Stem", "Roots", "Flowers"],
+    "answer": "Roots"
+  },
+  {
+    "question": "Which is the primary language spoken in Canada (two official languages — pick one major)?",
+    "options": ["Spanish", "French", "English", "German"],
+    "answer": "English"
+  },
+  {
+    "question": "Which scientist invented the telephone?",
+    "options": ["Thomas Edison", "Alexander Graham Bell", "Guglielmo Marconi", "Nikola Tesla"],
+    "answer": "Alexander Graham Bell"
+  },
+  {
+    "question": "Which is the capital of China?",
+    "options": ["Beijing", "Shanghai", "Hong Kong", "Shenzhen"],
+    "answer": "Beijing"
+  },
+  {
+    "question": "Which is the main ingredient of traditional Japanese sushi (protein)?",
+    "options": ["Beef", "Pork", "Fish", "Chicken"],
+    "answer": "Fish"
+  }
+]
